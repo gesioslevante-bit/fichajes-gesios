@@ -318,7 +318,7 @@ tbody tr:hover { background: var(--gris-fondo); }
 .cal-chip { border-radius:4px; padding:2px 6px; margin-bottom:2px; font-size:11px; color:#fff; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; max-width:100%; display:block; }
 .cal-chip.vacaciones { background:#3b82f6; }
 .cal-chip.permiso { background:#f59e0b; }
-.cal-chip.baja { background:#ef4444; }
+.cal-chip.baja { background:#ea580c; }
 .cal-chip.comp { background:#8b5cf6; }
 .cal-chip.otros { background:#6b7280; }
 .cal-chip.festivo { background:#dc2626; font-size:10px; max-width:100%; }
@@ -735,7 +735,7 @@ tbody tr:hover { background: var(--gris-fondo); }
       <div style="margin-top:12px;display:flex;gap:16px;flex-wrap:wrap;font-size:12px">
         <span style="display:flex;align-items:center;gap:4px"><span style="width:14px;height:14px;border-radius:3px;background:#3b82f6;display:inline-block"></span> Vacaciones</span>
         <span style="display:flex;align-items:center;gap:4px"><span style="width:14px;height:14px;border-radius:3px;background:#f59e0b;display:inline-block"></span> Permiso médico</span>
-        <span style="display:flex;align-items:center;gap:4px"><span style="width:14px;height:14px;border-radius:3px;background:#ef4444;display:inline-block"></span> Baja médica / laboral</span>
+        <span style="display:flex;align-items:center;gap:4px"><span style="width:14px;height:14px;border-radius:3px;background:#ea580c;display:inline-block"></span> Baja médica / laboral</span>
         <span style="display:flex;align-items:center;gap:4px"><span style="width:14px;height:14px;border-radius:3px;background:#8b5cf6;display:inline-block"></span> Comp. / Asuntos propios</span>
         <span style="display:flex;align-items:center;gap:4px"><span style="width:14px;height:14px;border-radius:3px;background:#6b7280;display:inline-block"></span> Otros</span>
         <span style="display:flex;align-items:center;gap:4px">⏳ En curso, sin fecha de alta aún</span>
@@ -3808,8 +3808,8 @@ async function exportarCalendarioPDF() {
   const colores = {
     'Vacaciones':           [59, 130, 246],
     'Permiso médico':       [245, 158, 11],
-    'Baja médica':          [239, 68, 68],
-    'Baja laboral':         [239, 68, 68],
+    'Baja médica':          [234, 88, 12],
+    'Baja laboral':         [234, 88, 12],
     'Compensación de horas':[139, 92, 246],
     'Asuntos propios':      [139, 92, 246],
     'Otros':                [107, 114, 128]
